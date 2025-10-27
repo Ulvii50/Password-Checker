@@ -16,6 +16,7 @@ namespace PasswordChecker
             if(password == "")
             {
                 MessageBox.Show("Please enter your password.","Missing Input", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
             }
 
             if(isValidPassword(password))
